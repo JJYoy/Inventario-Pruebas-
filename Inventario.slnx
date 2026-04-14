@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Inventario.BL/Inventario.BL.csproj" />
+  <Project Path="Inventario.MODEL/Inventario.MODEL.csproj" />
+  <Project Path="Inventario.UI/Inventario.UI.csproj" />
+  <Project Path="Pruebas/Pruebas.csproj" Id="37515fef-4d12-47e8-9cce-40f623febaf9" />
+</Solution>
